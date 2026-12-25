@@ -1,0 +1,6 @@
+{
+  "name": "SO2 Case Sim",
+  "description": "Симулятор кейсов Standoff 2 для Android (готовый APK на Java) и интерактивная веб-версия с рулеткой, инвентарём, контрактами и рынком.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
